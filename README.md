@@ -1,2 +1,2 @@
-# car-price-prediction-ml
-Car Price Prediction using Machine Learning (Task 3)
+# CodeAlpha_Car_Price_Prediction
+01 month Data Science Internship @ CodeAlpha ( Februaryy 2026 ) 
